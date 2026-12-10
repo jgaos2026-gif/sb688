@@ -90,18 +90,18 @@ export default function Home() {
           <p className="text-sm font-medium tracking-wide text-muted-foreground uppercase">
             Sovereign Stitch Integrity Board
           </p>
-          <h1 className="mt-2 text-3xl font-semibold">SB688 Data Integrity Command Dashboard</h1>
+          <h1 className="mt-2 text-3xl font-semibold">SB688 Data Integrity Demo Dashboard</h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Rule-driven integrity monitoring for autonomous business-in-a-box operations.
+            Static demonstration fixture. Not connected to live SB688, OASIS, AVA, or VERA evidence.
           </p>
-          <p className="mt-1 text-xs text-muted-foreground">Snapshot generated: {dashboardData.generatedAt}</p>
+          <p className="mt-1 text-xs text-muted-foreground">Fixture last updated: {dashboardData.generatedAt} · API served at: {dashboardData.servedAt}</p>
         </section>
 
         <section className="grid gap-4 md:grid-cols-3">
           <Card className="md:col-span-2">
             <CardHeader>
-              <CardTitle>Overall integrity score</CardTitle>
-              <CardDescription>Trusted state promotion readiness</CardDescription>
+              <CardTitle>Demo fixture score</CardTitle>
+              <CardDescription>Illustrative calculation only; not certification or live readiness</CardDescription>
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="flex items-center justify-between">
@@ -142,7 +142,7 @@ export default function Home() {
         <section className="grid gap-4 lg:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>Integrity checks</CardTitle>
+              <CardTitle>Sample integrity checks</CardTitle>
               <CardDescription>Pass/fail indicators across validation gates</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
@@ -166,7 +166,7 @@ export default function Home() {
 
           <Card>
             <CardHeader>
-              <CardTitle>Recent integrity events</CardTitle>
+              <CardTitle>Sample integrity events</CardTitle>
               <CardDescription>Violations and verification logs</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
