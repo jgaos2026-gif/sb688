@@ -9,7 +9,7 @@
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
-    "test": "vitest run ../shared",
+    "test": "vitest run",
     "format": "prettier --write ."
   },
   "dependencies": {
