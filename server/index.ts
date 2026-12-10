@@ -20,7 +20,7 @@ async function startServer() {
   app.get("/api/data-integrity", (_req, res) => {
     res.json({
       ...integrityDashboardData,
-      generatedAt: new Date().toISOString(),
+      servedAt: new Date().toISOString(),
     });
   });
 
