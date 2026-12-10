@@ -97,6 +97,10 @@ export default function Home() {
           <p className="mt-1 text-xs text-muted-foreground">Fixture last updated: {dashboardData.generatedAt} · API served at: {dashboardData.servedAt}</p>
         </section>
 
+        <div role="alert" className="rounded-xl border border-amber-500/50 bg-amber-50 p-4 text-sm text-amber-950 dark:bg-amber-950/30 dark:text-amber-100">
+          <strong>DEMO DATA ONLY.</strong> These checks and events are static examples from 2026-08-13. They are not live telemetry, a current integrity score, or certification evidence.
+        </div>
+
         <section className="grid gap-4 md:grid-cols-3">
           <Card className="md:col-span-2">
             <CardHeader>
