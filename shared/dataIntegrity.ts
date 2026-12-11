@@ -22,7 +22,10 @@ export type IntegrityRecord = {
 };
 
 export type IntegrityDashboardData = {
+  sourceType: "STATIC_DEMO_FIXTURE";
+  evidenceStatus: "UNVERIFIED";
   generatedAt: string;
+  servedAt: string;
   integrityChecks: IntegrityCheck[];
   integrityEvents: IntegrityEvent[];
   records: IntegrityRecord[];
@@ -30,7 +33,10 @@ export type IntegrityDashboardData = {
 };
 
 export const integrityDashboardData: IntegrityDashboardData = {
+  sourceType: "STATIC_DEMO_FIXTURE",
+  evidenceStatus: "UNVERIFIED",
   generatedAt: "2026-08-13 04:20 UTC",
+  servedAt: "",
   integrityChecks: [
     {
       id: "VERA-101",
