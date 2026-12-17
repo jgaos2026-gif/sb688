@@ -1,3 +1,5 @@
+> **Superseded by [sb688-public](https://github.com/jgaos2026-gif/sb688-public)**, which also holds the imported `jaysgraphicarts-ai/sb688` tree. The dashboard here runs on static fixture data and is kept read-only for history.
+
 # SB688 — JGA OS 2026 GIF
 
 **Public Domain:** `jgaos2026-gif.com`  
